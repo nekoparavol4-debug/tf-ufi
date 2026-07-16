@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "failure_type": null,
+  "failures": [],
+  "score": 0.9992,
+  "metrics": {
+    "contact_overlap": 0.7144,
+    "effect_change": 0.0612,
+    "edit_change": 0.0595,
+    "background_change": 0.0001,
+    "contact_bbox": [
+      275,
+      250,
+      458,
+      392
+    ],
+    "food_bbox": [
+      236,
+      121,
+      424,
+      383
+    ],
+    "effect_bbox": [
+      259,
+      221,
+      425,
+      386
+    ]
+  }
+}
