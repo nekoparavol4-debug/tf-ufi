@@ -1,0 +1,52 @@
+{
+  "success": true,
+  "failure_type": null,
+  "failures": [],
+  "score": 0.9518,
+  "metrics": {
+    "contact_overlap": 0.8379314882231677,
+    "food_reached_ratio": 0.8770141853739154,
+    "contact_bbox": [
+      275,
+      250,
+      458,
+      392
+    ],
+    "food_bbox": [
+      259,
+      221,
+      458,
+      392
+    ],
+    "effect_change": 0.1802,
+    "edit_change": 0.1085,
+    "background_change": 0.0084,
+    "effect_bbox": [
+      259,
+      221,
+      425,
+      386
+    ],
+    "edit_bbox": [
+      229,
+      191,
+      488,
+      422
+    ],
+    "utensil_score": 1.0,
+    "score_components": {
+      "contact": 1.0,
+      "effect": 1.0,
+      "background": 0.7592,
+      "utensil": 1.0
+    },
+    "utensil_change": 0.1145
+  },
+  "plan": {
+    "utensil": "",
+    "action": "",
+    "food": "",
+    "source": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/source.png",
+    "result": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/staged_ufi_prior/result.png"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "status": "INVALID",
+  "pair_confidence": 0.192,
+  "rejection_reasons": [
+    "instance_1_not_elongated",
+    "instance_2_not_elongated",
+    "pair_length_ratio_implausible"
+  ],
+  "instance_1": {
+    "centerline": [
+      [
+        428.4862976074219,
+        335.5975646972656
+      ],
+      [
+        515.3064575195312,
+        400.2137451171875
+      ]
+    ],
+    "source_tip": [
+      428.4862976074219,
+      335.5975646972656
+    ],
+    "tail": [
+      515.3064575195312,
+      400.2137451171875
+    ],
+    "width": 32.708,
+    "length": 108.227,
+    "coverage": 1.0,
+    "residual": 7.65,
+    "confidence": 0.657,
+    "fragment_ids": [
+      1
+    ]
+  },
+  "instance_2": {
+    "centerline": [
+      [
+        297.4842224121094,
+        244.60940551757812
+      ],
+      [
+        271.42950439453125,
+        215.15878295898438
+      ]
+    ],
+    "source_tip": [
+      297.4842224121094,
+      244.60940551757812
+    ],
+    "tail": [
+      271.42950439453125,
+      215.15878295898438
+    ],
+    "width": 27.742,
+    "length": 39.322,
+    "coverage": 1.0,
+    "residual": 4.596,
+    "confidence": 0.583,
+    "fragment_ids": [
+      0
+    ]
+  },
+  "fragments": [
+    {
+      "id": 0,
+      "centroid": [
+        284.8670654296875,
+        230.34776306152344
+      ],
+      "major_length": 39.322,
+      "minor_width": 27.742,
+      "elongation": 1.417
+    },
+    {
+      "id": 1,
+      "centroid": [
+        470.5190734863281,
+        366.8805847167969
+      ],
+      "major_length": 108.227,
+      "minor_width": 32.708,
+      "elongation": 3.309
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "type": "compositing_smoke",
+  "source_candidate": "outputs\\custom_ufi_20260716_chord\\candidate_000_seed_42.png",
+  "note": "uses one generated candidate at three masks; not three independent model generations"
+}

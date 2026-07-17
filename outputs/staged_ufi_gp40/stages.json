@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "steps": 1,
+  "paths": {
+    "stage_food": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/staged_ufi/stage_1_food.png",
+    "stage_utensil": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/staged_ufi/stage_2_utensil.png",
+    "stage_joint_raw": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/staged_ufi/stage_3_joint_raw.png",
+    "result": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/staged_ufi/result.png"
+  }
+}

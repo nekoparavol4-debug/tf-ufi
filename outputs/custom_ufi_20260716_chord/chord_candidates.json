@@ -1,0 +1,140 @@
+{
+  "backend": "ChordEdit-SD-Turbo-frozen",
+  "seeds": [
+    42
+  ],
+  "candidates": [
+    {
+      "success": false,
+      "failure_type": "background_drift",
+      "failures": [
+        "background_drift"
+      ],
+      "score": 0.7,
+      "metrics": {
+        "contact_overlap": 0.8379314882231677,
+        "food_reached_ratio": 0.8770141853739154,
+        "contact_bbox": [
+          275,
+          250,
+          458,
+          392
+        ],
+        "food_bbox": [
+          259,
+          221,
+          458,
+          392
+        ],
+        "effect_change": 0.1552,
+        "edit_change": 0.1199,
+        "background_change": 0.0644,
+        "effect_bbox": [
+          259,
+          221,
+          425,
+          386
+        ],
+        "edit_bbox": [
+          229,
+          191,
+          488,
+          422
+        ],
+        "score_components": {
+          "contact": 1.0,
+          "effect": 1.0,
+          "background": 0.0
+        }
+      },
+      "result": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/chord_candidates/candidate_000_seed_42.png",
+      "plan": {
+        "utensil": "chopsticks",
+        "action": "lifting",
+        "food": "noodles"
+      },
+      "candidate_index": 0,
+      "seed": 42,
+      "backend": "ChordEdit-SD-Turbo-frozen",
+      "rank": 1,
+      "repair_actions": [
+        {
+          "name": "strengthen_background_memory",
+          "reason": "Reuse KV-Edit background tokens and source trajectory.",
+          "priority": 0
+        },
+        {
+          "name": "reduce_edit_region",
+          "reason": "Shrink the editable region and restore the reference outside it.",
+          "priority": 1
+        }
+      ]
+    }
+  ],
+  "best": {
+    "success": false,
+    "failure_type": "background_drift",
+    "failures": [
+      "background_drift"
+    ],
+    "score": 0.7,
+    "metrics": {
+      "contact_overlap": 0.8379314882231677,
+      "food_reached_ratio": 0.8770141853739154,
+      "contact_bbox": [
+        275,
+        250,
+        458,
+        392
+      ],
+      "food_bbox": [
+        259,
+        221,
+        458,
+        392
+      ],
+      "effect_change": 0.1552,
+      "edit_change": 0.1199,
+      "background_change": 0.0644,
+      "effect_bbox": [
+        259,
+        221,
+        425,
+        386
+      ],
+      "edit_bbox": [
+        229,
+        191,
+        488,
+        422
+      ],
+      "score_components": {
+        "contact": 1.0,
+        "effect": 1.0,
+        "background": 0.0
+      }
+    },
+    "result": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/chord_candidates/candidate_000_seed_42.png",
+    "plan": {
+      "utensil": "chopsticks",
+      "action": "lifting",
+      "food": "noodles"
+    },
+    "candidate_index": 0,
+    "seed": 42,
+    "backend": "ChordEdit-SD-Turbo-frozen",
+    "rank": 1,
+    "repair_actions": [
+      {
+        "name": "strengthen_background_memory",
+        "reason": "Reuse KV-Edit background tokens and source trajectory.",
+        "priority": 0
+      },
+      {
+        "name": "reduce_edit_region",
+        "reason": "Shrink the editable region and restore the reference outside it.",
+        "priority": 1
+      }
+    ]
+  }
+}

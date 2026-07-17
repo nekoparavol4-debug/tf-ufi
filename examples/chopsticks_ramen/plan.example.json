@@ -1,0 +1,27 @@
+{
+  "source": "source.png",
+  "result": "result.png",
+  "utensil": "chopsticks",
+  "action": "lifting",
+  "food": "noodles",
+  "source_prompt": "A photo of a bowl of ramen with chopsticks resting above the noodles",
+  "target_prompt": "A photo of chopsticks gripping and lifting a few noodles from the ramen bowl",
+  "masks": {
+    "contact": "contact_mask.png",
+    "food": "food_mask.png",
+    "effect": "effect_mask.png",
+    "edit": "edit_mask.png",
+    "endpoint_a": "endpoint_a_mask.png",
+    "endpoint_b": "endpoint_b_mask.png"
+  },
+  "thresholds": {
+    "contact_overlap_min": 0.08,
+    "effect_change_min": 0.015,
+    "background_change_max": 0.035,
+    "endpoint_distance_max": 0.12,
+    "contact_radius": 8
+  },
+  "metadata": {
+    "note": "Replace the placeholder image and masks with aligned model inputs/outputs."
+  }
+}

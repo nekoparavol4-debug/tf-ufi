@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "steps": 1,
+  "paths": {
+    "stage_food": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/staged_ufi_motion/stage_1_food.png",
+    "stage_motion": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/staged_ufi_motion/stage_2_geometric_motion.png",
+    "stage_joint_raw": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/staged_ufi_motion/stage_3_contact_repair_raw.png",
+    "result": "/home/yanai-lab/guo-z/ufi_paper_repro/runs/custom_ufi_20260716_qwen/staged_ufi_motion/result.png"
+  },
+  "motion_plan": {
+    "source_tip": [
+      274.0,
+      213.0
+    ],
+    "target_tip": [
+      274.0,
+      153.0
+    ],
+    "translation": [
+      0.0,
+      -60.0
+    ],
+    "source_bbox": [
+      266,
+      212,
+      512,
+      412
+    ],
+    "target_bbox": [
+      266,
+      152,
+      512,
+      352
+    ],
+    "trajectory_bbox": [
+      258,
+      144,
+      512,
+      420
+    ],
+    "carried_food_bbox": [
+      298,
+      231,
+      332,
+      268
+    ],
+    "repair_bbox": [
+      252,
+      157,
+      512,
+      426
+    ],
+    "confidence": 1.0
+  },
+  "motion_validation": {
+    "passed": true,
+    "displacement": 60.0,
+    "direction_ok": true,
+    "carried_food_pixels": 340,
+    "trajectory_pixels": 17249,
+    "confidence": 1.0
+  },
+  "note": "stage 2 is deterministic geometry; diffusion is used only for contact repair"
+}

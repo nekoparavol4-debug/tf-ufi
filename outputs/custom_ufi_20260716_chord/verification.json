@@ -1,0 +1,51 @@
+{
+  "success": false,
+  "failure_type": "background_drift",
+  "failures": [
+    "background_drift"
+  ],
+  "score": 0.7,
+  "metrics": {
+    "contact_overlap": 0.8379314882231677,
+    "food_reached_ratio": 0.8770141853739154,
+    "contact_bbox": [
+      275,
+      250,
+      458,
+      392
+    ],
+    "food_bbox": [
+      259,
+      221,
+      458,
+      392
+    ],
+    "effect_change": 0.1552,
+    "edit_change": 0.1199,
+    "background_change": 0.0644,
+    "effect_bbox": [
+      259,
+      221,
+      425,
+      386
+    ],
+    "edit_bbox": [
+      229,
+      191,
+      488,
+      422
+    ],
+    "score_components": {
+      "contact": 1.0,
+      "effect": 1.0,
+      "background": 0.0
+    }
+  },
+  "plan": {
+    "utensil": "",
+    "action": "",
+    "food": "",
+    "source": "C:\\Users\\kaku\\ufi_paper_repro\\research_sources\\tf-ufi\\outputs\\custom_ufi_20260716_chord\\source.png",
+    "result": "C:\\Users\\kaku\\ufi_paper_repro\\research_sources\\tf-ufi\\outputs\\custom_ufi_20260716_chord\\candidate_000_seed_42.png"
+  }
+}

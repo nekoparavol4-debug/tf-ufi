@@ -1,0 +1,24 @@
+[
+  {
+    "success": false,
+    "score": 0.71,
+    "failures": ["contact_not_overlapping_food", "food_effect_not_visible"],
+    "metrics": {
+      "contact_overlap": 0.04,
+      "effect_change": 0.009,
+      "background_change": 0.004
+    }
+  },
+  {
+    "success": true,
+    "score": 0.93,
+    "failures": [],
+    "metrics": {
+      "contact_overlap": 0.21,
+      "effect_change": 0.048,
+      "background_change": 0.006,
+      "endpoint_distance_normalized": 0.03
+    }
+  }
+]
+

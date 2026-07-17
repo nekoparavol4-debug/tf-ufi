@@ -1,0 +1,31 @@
+{
+  "source": "source.png",
+  "result": "result.png",
+  "masks": {
+    "contact": "contact.png",
+    "food": "food.png",
+    "effect": "effect.png",
+    "edit": "edit.png",
+    "utensil": "utensil.png"
+  },
+  "utensil": "chopsticks",
+  "action": "lifting",
+  "food": "noodles",
+  "source_prompt": "A top-down photo of a bowl of ramen with pale wooden chopsticks resting above the noodles.",
+  "target_prompt": "Make the pointed tips of the chopsticks firmly grip and visibly lift a small bundle of noodles above the bowl, with a hanging arc of noodles suspended between the tips and the bowl. Do not leave both chopsticks resting flat. Preserve the bowl, broth, vegetables, lighting, and background outside this interaction.",
+  "thresholds": {
+    "contact_overlap_min": 0.08,
+    "effect_change_min": 0.015,
+    "utensil_change_min": 0.01,
+    "background_change_max": 0.035,
+    "contact_radius": 8
+  },
+  "metadata": {
+    "validation_type": "ufi_custom_validation",
+    "input_provenance": "local proxy image; not an official paper benchmark pair",
+    "model_family": "ChordEdit/SD-Turbo frozen backend + UFI background repair",
+    "qwen_mirage_status": "first run stopped during shared-storage TorchInductor page-lock wait; no result was accepted",
+    "crop_bbox_xyxy": [190, 150, 480, 450],
+    "mask_note": "food and edit masks are derived from the supplied contact/effect masks for protocol validation"
+  }
+}
